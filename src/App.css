@@ -1,38 +1,83 @@
-.App {
-  text-align: center;
+:root {
+  --primary-color: #00747c;
+  --secondary-color: #62d9fc;
+  --button-color: #202022;
+  --bg-color: #f6f7fb;
+  --text-color: #222222;
+  --shadow: 0 5px 15px rgba(0, 0, 0, 0, 12);
+  --shadow2: 20px 20px 60px #bebebe, -20px -20px 60px #ffffff;
+  --shadow3: 0 10px 30px rgba(0, 0, 0, 0.2);
+  --link-text-color: #ffffff;
+  --transition: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --card-radius: 1rem;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.container {
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  gap: 3rem;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  flex-wrap: wrap;
+  margin-top: 5rem;
 }
 
-.App-link {
-  color: #61dafb;
+.card {
+  background: #ffffff;
+  border: 3px solid #e0e0e0;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  flex: 1 1 calc(35%-20px);
+  text-align: center;
+  max-width: 300px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.card:hover {
+    transform: translateY(-10px) scale(1,1);
+    outline: 2px solid rgb(0, 110, 255);
+    cursor: pointer;
+    box-shadow: 20px 20px 60px #bebebe,
+               -20px -20px 60px #ffffff;
+}
+
+.image {
+    width: 100%;
+    border-radius: 15px;
+    height: 300px;
+    padding: 5px;
+    display: block;
+    
+}
+
+h3{
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    
+}
+
+p{
+    
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.title {
+  text-align: center;
+  margin-top: 3rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.title h1{
+  color: var(--primary-color);
+}
+
+.title h2 { 
+  color: var(--secondary-color);
 }

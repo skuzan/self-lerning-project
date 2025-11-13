@@ -1,0 +1,56 @@
+:root {
+  --primary-color: #00747c;
+  --secondary-color: #62d9fc;
+  --button-color: #202022;
+  --bg-color: #f6f7fb;
+  --text-color: #222222;
+  --shadow: 0 5px 15px rgba(0, 0, 0, 0, 12);
+  --shadow2: 20px 20px 60px #bebebe, -20px -20px 60px #ffffff;
+  --shadow3: 0 10px 30px rgba(0, 0, 0, 0.2);
+  --link-text-color: #ffffff;
+  --transition: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --card-radius: 1rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--background);
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  padding: 50px 20px;
+}
+.container {
+  height: 2rem;
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  justify-content: center;
+}
+
+.nav-list a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 0.7rem;
+  border-radius: 0.5rem;
+  transition: all var(--transition);
+}
+
+.nav-list a:hover {
+  background: var(--accent-color);
+  color: var(--primary-color);
+  transform: scale(1.07);
+}
+
+
